@@ -1,5 +1,5 @@
 Welcome to the DBVcolors wiki!
-# Overview of intended analysis steps.
+# Overview of intended analysis steps:
 
 ## Aperture photometry
 
