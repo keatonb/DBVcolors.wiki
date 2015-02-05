@@ -3,6 +3,8 @@ Welcome to the DBVcolors wiki!
 
 ## Aperture photometry
 
+## Check whether conditions were photometric
+
 ## Determine airmass-color corrections
 
 ## Get absolute magnitude of comparison stars
