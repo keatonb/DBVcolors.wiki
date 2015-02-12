@@ -1,6 +1,8 @@
 Welcome to the DBVcolors wiki!
 # Overview of intended analysis steps:
 
+## Write Automatic Data Reduction Pipeline (Keaton, later)
+
 ## Aperture photometry (Keaton)
 This aspect of the project is being developed in the "photometry" branch of the project.  Currently, Keaton is testing the following aspects of the problem in an IPython Notebook that will eventually be incorporated into a proper Python script:
 * Select star locations by hand with DS9
