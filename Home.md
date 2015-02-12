@@ -9,7 +9,9 @@ This aspect of the project is being developed in the "photometry" branch of the 
 * Perform aperture photometry at those locations for multiple aperture sizes.
 * Choose best aperture.
 * Extract and compute values of interest from header information.
+
 The in-progress IPython Notebook can be viewed here: [http://nbviewer.ipython.org/github/keatonb/DBVcolors/blob/photometry/MONET_Photometry.ipynb](http://nbviewer.ipython.org/github/keatonb/DBVcolors/blob/photometry/MONET_Photometry.ipynb)
+
 This portion of the DBV colors project will return instrumental magnitudes and magnitude errors, times observed, airmasses, and filters used.  Let me know if you need more information from this step than that.
 
 ## Check whether conditions were photometric
