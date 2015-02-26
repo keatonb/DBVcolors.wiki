@@ -20,6 +20,6 @@ This portion of the DBV colors project will return instrumental magnitudes and m
 
 ## Determine airmass-color corrections
 
-## Get absolute magnitude of comparison stars
+## Get apparent magnitude of comparison stars
 
-## Get absolute average magnitude of target stars
+## Get apparent average magnitude of target stars
