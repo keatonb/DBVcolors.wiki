@@ -19,6 +19,9 @@ This portion of the DBV colors project will return instrumental magnitudes and m
 ## Check whether conditions were photometric
 
 ## Determine airmass-color corrections
+This part of the project is being developed in the "airmass" branch. This section of the code should be able to do the following:
+* Using the magnitudes measured in the aperture photometry package and the airmass of the star at the time of each measurement, makes a graph of the instrumental magnitude vs. airmass.
+* Fits a line to the data and extrapolates this line to zero airmass in order to find the instrumental magnitude of the star at zero airmass
 
 ## Get apparent magnitude of comparison stars
 
