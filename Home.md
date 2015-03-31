@@ -24,5 +24,6 @@ This part of the project is being developed in the "airmass" branch. This sectio
 * Fits a line to the data and extrapolates this line to zero airmass in order to find the instrumental magnitude of the star at zero airmass
 
 ## Get apparent magnitude of comparison stars
+This part of the project is being developed in the "appmag" branch. This section of the project will use the airmass-color corrected magnitudes of the target stars to find relative magnitudes when compared to our standard target fields.
 
 ## Get apparent average magnitude of target stars
